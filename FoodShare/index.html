@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodShare | Food Donation Management</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">F</span><div><b>FoodShare</b><small>Donation Management</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="navigation">
+      <button class="nav-item active" data-view="dashboard">▦ <span>Dashboard</span></button>
+      <button class="nav-item" data-view="FOOD_CATEGORY">◈ <span>Food Categories</span></button>
+      <button class="nav-item" data-view="FOOD_ITEM">♧ <span>Food Items</span></button>
+      <button class="nav-item" data-view="FOOD_PROVIDER">♙ <span>Food Providers</span></button>
+      <button class="nav-item" data-view="PROVIDER_LOCATION">⌖ <span>Provider Locations</span></button>
+      <button class="nav-item" data-view="NGO">⌂ <span>NGOs</span></button>
+      <button class="nav-item" data-view="NGO_BRANCH">⌖ <span>NGO Branches</span></button>
+      <button class="nav-item" data-view="DONATION">♡ <span>Donations</span></button>
+      <button class="nav-item" data-view="DONATION_ITEM">▤ <span>Donation Items</span></button>
+      <button class="nav-item" data-view="QUALITY_INSPECTION">✓ <span>Quality Inspections</span></button>
+      <button class="nav-item" data-view="COLLECTION">⇢ <span>Collections</span></button>
+      <button class="nav-item" data-view="COLLECTION_ASSIGNMENT">♧ <span>Volunteers</span></button>
+      <button class="nav-item" data-view="VEHICLE">▰ <span>Vehicles</span></button>
+      <button class="nav-item" data-view="STORAGE_FACILITY">▣ <span>Storage Facilities</span></button>
+      <button class="nav-item" data-view="FOOD_REQUEST">☷ <span>Food Requests</span></button>
+      <button class="nav-item" data-view="REQUEST_ITEM">▤ <span>Request Items</span></button>
+      <button class="nav-item" data-view="DONATION_ALLOCATION">⇄ <span>Allocations</span></button>
+      <button class="nav-item" data-view="DISTRIBUTION">↗ <span>Distributions</span></button>
+      <button class="nav-item" data-view="DISTRIBUTION_ITEM">▤ <span>Distribution Items</span></button>
+      <button class="nav-item" data-view="FEEDBACK">☆ <span>Feedback</span></button>
+      <button class="nav-item" data-view="DELIVERY_ATTEMPT">⇢ <span>Delivery Attempts</span></button>
+    </nav>
+    <div class="sidebar-foot">Making surplus food matter.</div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><div class="eyebrow">FOODSHARE WORKSPACE</div><h1 id="pageTitle">Dashboard</h1></div>
+      <div class="top-actions"><span class="status-dot"></span><span>Oracle database workspace</span></div>
+    </header>
+    <section id="dashboardView">
+      <div class="welcome">
+        <div><div class="eyebrow light">WELCOME TO FOODSHARE</div><h2>Good food deserves<br>another chance.</h2><p>Manage donations, coordinate collections and support communities from one place.</p></div>
+        <div class="welcome-icon">♧</div>
+      </div>
+      <div class="section-heading"><div><h2>Overview</h2><p>Live totals from your FoodShare database</p></div><button class="outline-btn" id="refreshDashboard">↻ Refresh</button></div>
+      <div class="stats-grid" id="statsGrid">
+        <article class="stat-card"><span>Food Categories</span><strong id="statCategories">—</strong><small>Available categories</small></article>
+        <article class="stat-card"><span>Food Items</span><strong id="statItems">—</strong><small>Registered food items</small></article>
+        <article class="stat-card"><span>Donations</span><strong id="statDonations">—</strong><small>Recorded donations</small></article>
+        <article class="stat-card"><span>Food Requests</span><strong id="statRequests">—</strong><small>Requests from branches</small></article>
+      </div>
+      <div class="panel quick-panel"><div><h3>Manage your records</h3><p>Choose a section from the left navigation to view existing records or add a new one.</p></div><span class="panel-leaf">✳</span></div>
+    </section>
+
+    <section id="tableView" class="hidden">
+      <div class="section-heading"><div><h2 id="tableHeading">Records</h2><p id="tableDescription">View and manage database records</p></div><button class="primary-btn" id="showAddForm">＋ Add New Record</button></div>
+      <div id="message" class="message hidden"></div>
+      <div id="addPanel" class="panel hidden"><div class="panel-title"><div><h3 id="formHeading">Add record</h3><p>Enter the details below. Required fields are marked.</p></div><button class="icon-btn" id="closeForm" aria-label="Close">×</button></div><form id="recordForm" class="record-form"></form></div>
+      <div class="panel table-panel"><div class="table-toolbar"><h3 id="recordsTitle">Records</h3><button class="outline-btn" id="refreshTable">↻ Refresh</button></div><div class="table-wrap"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div></div>
+    </section>
+    <footer>FoodShare <span>•</span> Green actions. Stronger communities.</footer>
+  </main>
+  <script src="assets/app.js"></script>
+</body>
+</html>
